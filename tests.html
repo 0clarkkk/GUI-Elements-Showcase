@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GUI Test Cases</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Page Header Animation */
+        .page-title {
+            text-align: center;
+            font-size: 2.5rem;
+            color: white;
+            overflow: hidden;
+            white-space: nowrap;
+            border-right: 4px solid white;
+            width: fit-content;
+            margin: 0 auto 20px auto;
+            animation: typing 3s steps(40, end) infinite, blink 0.75s step-end infinite;
+        }
+
+        @keyframes typing {
+            0%, 20% { width: 0; }
+            40%, 60% { width: 23ch; } /* adjust to text length */
+            80%, 100% { width: 0; }
+        }
+
+        @keyframes blink {
+            50% { border-color: transparent; }
+        }
+
+        /* Stats summary card */
+        .stats-summary {
+            background-color: #008080; /* teal */
+            color: white;
+            padding: 15px;
+            border-radius: 10px;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .accordion .acc-btn {
+            background-color: #008080;
+            color: white;
+            cursor: pointer;
+        }
+
+        .accordion .acc-content {
+            background-color: #f1f1f1;
+        }
+
+        .styled-table th {
+            background-color: #008080;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+<nav class="navbar">
+    <a href="index.html">Home</a>
+    <a href="tests.html">Test Cases</a>
+    <a href="team.html">Our Team</a>
+</nav>
+
+<header class="page-header">
+    <h1 class="page-title"><span class="text">Test Case Documentation</span></h1>
+</header>
+
+<section class="container">
+
+  <div class="card stats-summary">
+    <h2>Test Summary</h2>
+    <p>Total Tests: <span id="totalTests">9</span> | 
+       Passed: <span id="passedTests">9</span> | 
+       Failed: <span id="failedTests">0</span>
+    </p>
+  </div>
+
+  <h2>Test Scenarios</h2>
+
+  <div class="accordion">
+
+      <!-- TC-01 Textbox -->
+      <div class="acc-item">
+          <button class="acc-btn">TC-01 — Textbox Input</button>
+          <div class="acc-content">
+              <table class="styled-table">
+                  <tr><th>Steps</th><td>Click textbox → Type name</td></tr>
+                  <tr><th>Input</th><td>"John Doe"</td></tr>
+                  <tr><th>Expected</th><td>Accepts text</td></tr>
+                  <tr><th>Observed</th><td>Correct</td></tr>
+              </table>
+          </div>
+      </div>
+
+      <!-- TC-02 Dropdown -->
+      <div class="acc-item">
+          <button class="acc-btn">TC-02 — Dropdown</button>
+          <div class="acc-content">
+              <table class="styled-table">
+                  <tr><th>Steps</th><td>Select an option</td></tr>
+                  <tr><th>Expected</th><td>Allows one selection</td></tr>
+                  <tr><th>Observed</th><td>Correct</td></tr>
+              </table>
+          </div>
+      </div>
+
+      <!-- TC-03 Radio Buttons -->
+      <div class="acc-item">
+          <button class="acc-btn">TC-03 — Radio Buttons</button>
+          <div class="acc-content">
+              <table class="styled-table">
+                  <tr><th>Steps</th><td>Select Male → Select Female</td></tr>
+                  <tr><th>Expected</th><td>Only one selected</td></tr>
+                  <tr><th>Observed</th><td>Correct</td></tr>
+              </table>
+          </div>
+      </div>
+
+      <!-- TC-04 Checkbox -->
+      <div class="acc-item">
+          <button class="acc-btn">TC-04 — Checkbox</button>
+          <div class="acc-content">
+              <table class="styled-table">
+                  <tr><th>Steps</th><td>Click checkbox</td></tr>
+                  <tr><th>Expected</th><td>Toggles</td></tr>
+                  <tr><th>Observed</th><td>Correct</td></tr>
+              </table>
+          </div>
+      </div>
+
+      <!-- TC-05 Slider -->
+      <div class="acc-item">
+          <button class="acc-btn">TC-05 — Slider</button>
+          <div class="acc-content">
+              <table class="styled-table">
+                  <tr><th>Steps</th><td>Drag slider</td></tr>
+                  <tr><th>Expected</th><td>Updates value</td></tr>
+                  <tr><th>Observed</th><td>Correct</td></tr>
+              </table>
+          </div>
+      </div>
+
+      <!-- TC-06 Submit -->
+      <div class="acc-item">
+          <button class="acc-btn">TC-06 — Submit Button</button>
+          <div class="acc-content">
+              <table class="styled-table">
+                  <tr><th>Steps</th><td>Fill form → Submit</td></tr>
+                  <tr><th>Expected</th><td>Displays summary</td></tr>
+                  <tr><th>Observed</th><td>Correct</td></tr>
+              </table>
+          </div>
+      </div>
+
+      <!-- TC-07 Summary Table -->
+      <div class="acc-item">
+          <button class="acc-btn">TC-07 — Summary Table</button>
+          <div class="acc-content">
+              <table class="styled-table">
+                  <tr><th>Steps</th><td>Fill form → Submit → Check summary table</td></tr>
+                  <tr><th>Expected</th><td>Displays correct entered data</td></tr>
+                  <tr><th>Observed</th><td>Correct</td></tr>
+              </table>
+          </div>
+      </div>
+
+      <!-- TC-08 Image Carousel -->
+      <div class="acc-item">
+          <button class="acc-btn">TC-08 — Image Carousel</button>
+          <div class="acc-content">
+              <table class="styled-table">
+                  <tr><th>Steps</th><td>Navigate carousel → Click next/prev → Observe images</td></tr>
+                  <tr><th>Expected</th><td>Images slide correctly with smooth transition</td></tr>
+                  <tr><th>Observed</th><td>Correct</td></tr>
+              </table>
+          </div>
+      </div>
+
+      <!-- TC-09 Video Carousel -->
+      <div class="acc-item">
+          <button class="acc-btn">TC-09 — Video Carousel</button>
+          <div class="acc-content">
+              <table class="styled-table">
+                  <tr><th>Steps</th><td>Play video → Navigate carousel → Observe playback</td></tr>
+                  <tr><th>Expected</th><td>Video plays and switches correctly, no glitches</td></tr>
+                  <tr><th>Observed</th><td>Correct</td></tr>
+              </table>
+          </div>
+      </div>
+
+  </div>
+
+</section>
+
+<script>
+document.querySelectorAll(".acc-btn").forEach(btn => {
+    btn.addEventListener("click", () => {
+        btn.classList.toggle("active");
+        const content = btn.nextElementSibling;
+        content.style.maxHeight = content.style.maxHeight ? null : content.scrollHeight + "px";
+    });
+});
+</script>
+
+</body>
+</html>

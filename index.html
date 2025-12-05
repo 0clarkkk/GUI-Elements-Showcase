@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GUI Elements Demo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- STICKY NAVBAR -->
+<nav class="navbar">
+    <a href="index.html">Home</a>
+    <a href="tests.html">Test Cases</a>
+    <a href="team.html">Our Team</a>
+</nav>
+
+<!-- PAGE TITLE (separate) -->
+<header class="page-header">
+    <h1 class="page-title">
+        <h1 class="page-title"><span class="text">Showcasing GUI Elements</span></h1>
+    </h1>
+</header>
+
+<section class="container">
+
+    <!-- Images & Videos -->
+<div class="card">
+    <h2>Media Showcase</h2>
+
+    <!-- IMAGE CAROUSEL -->
+    <div class="carousel-container image-carousel">
+        <button class="carousel-btn left" onclick="prevSlide('image')">&#10094;</button>
+        <div class="carousel-track" id="imageTrack">
+            <img src="assets/pic1.jfif" class="carousel-item">
+            <img src="assets/pic2.jfif" class="carousel-item">
+            <img src="assets/pic3.jfif" class="carousel-item">
+            <img src="assets/pic4.jfif" class="carousel-item">
+            <img src="assets/pic5.jfif" class="carousel-item">
+        </div>
+        <button class="carousel-btn right" onclick="nextSlide('image')">&#10095;</button>
+    </div>
+
+    <!-- VIDEO CAROUSEL -->
+    <div class="carousel-container video-carousel" style="margin-top: 20px;">
+        <button class="carousel-btn left" onclick="prevSlide('video')">&#10094;</button>
+        <div class="carousel-track" id="videoTrack">
+            <video class="carousel-video" controls>
+                <source src="assets/vid1.mp4" type="video/mp4">
+            </video>
+            <video class="carousel-video" controls>
+                <source src="assets/vid2.mp4" type="video/mp4">
+            </video>
+            <video class="carousel-video" controls>
+                <source src="assets/vid3.mp4" type="video/mp4">
+            </video>
+        </div>
+        <button class="carousel-btn right" onclick="nextSlide('video')">&#10095;</button>
+    </div>
+</div>
+
+
+    <!-- Textbox -->
+    <div class="card">
+        <h2>Textbox</h2>
+        <input type="text" id="nameInput" placeholder="Enter your name" class="input">
+    </div>
+
+    <!-- Dropdown -->
+    <div class="card">
+        <h2>Dropdown</h2>
+        <select id="dropdown" class="input">
+            <option value="">Choose Option</option>
+            <option value="Option 1">Option 1</option>
+            <option value="Option 2">Option 2</option>
+        </select>
+    </div>
+
+    <!-- Radio Buttons -->
+    <div class="card">
+        <h2>Radio Buttons</h2>
+        <label><input type="radio" name="gender" value="Male"> Male</label><br>
+        <label><input type="radio" name="gender" value="Female"> Female</label>
+    </div>
+
+    <!-- Checkbox -->
+    <div class="card">
+        <h2>Checkbox</h2>
+        <label><input type="checkbox" id="agreeCheck"> Agree to Terms</label>
+    </div>
+
+    <!-- Slider -->
+    <div class="card">
+        <h2>Slider</h2>
+        <div class="slider-container">
+            <input type="range" id="volumeSlider" min="0" max="100" value="50" class="slider">
+            <span id="sliderValue">50</span>
+        </div>
+    </div>
+
+    <!-- Submit -->
+    <div class="card">
+        <h2>Submit</h2>
+        <button onclick="showSummary()" class="btn">Submit</button>
+    </div>
+
+    <!-- Summary Table -->
+    <div class="card">
+        <h2>Summary Table</h2>
+        <table class="styled-table">
+            <tr><th>Item</th><th>Status</th></tr>
+            <tr><td>Name Entered</td><td id="summaryName">-</td></tr>
+            <tr><td>Selected Option</td><td id="summaryDropdown">-</td></tr>
+            <tr><td>Gender</td><td id="summaryGender">-</td></tr>
+            <tr><td>Terms Accepted</td><td id="summaryCheck">-</td></tr>
+            <tr><td>Slider Value</td><td id="summarySlider">-</td></tr>
+        </table>
+    </div>
+
+    <div class="card card-large">
+        <h2 class="section-title">✨ Interactive Elements</h2>
+
+        <!-- FEATURE CARDS -->
+        <div class="feature-row">
+            <div class="feature-card">
+                <h3>Speed</h3>
+                <p>Fast user interaction for UI components.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Design</h3>
+                <p>Enhanced teal modern interface.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Performance</h3>
+                <p>Smooth animations and transitions.</p>
+            </div>
+        </div>
+
+        <!-- PROGRAMMING LANGUAGE CIRCULAR PROGRESS -->
+        <h3 class="section-subtitle">Programming Skill Indicators</h3>
+        <div class="circle-row">
+            <div class="circle">
+                <svg>
+                    <circle cx="60" cy="60" r="50"></circle>
+                    <circle cx="60" cy="60" r="50" style="--percent: 90"></circle>
+                </svg>
+                <p>HTML - 90%</p>
+            </div>
+            <div class="circle">
+                <svg>
+                    <circle cx="60" cy="60" r="50"></circle>
+                    <circle cx="60" cy="60" r="50" style="--percent: 85"></circle>
+                </svg>
+                <p>CSS - 85%</p>
+            </div>
+            <div class="circle">
+                <svg>
+                    <circle cx="60" cy="60" r="50"></circle>
+                    <circle cx="60" cy="60" r="50" style="--percent: 75"></circle>
+                </svg>
+                <p>JavaScript - 75%</p>
+            </div>
+            <div class="circle">
+                <svg>
+                    <circle cx="60" cy="60" r="50"></circle>
+                    <circle cx="60" cy="60" r="50" style="--percent: 65"></circle>
+                </svg>
+                <p>Python - 65%</p>
+            </div>
+        </div>
+
+        <!-- TOGGLE SWITCHES -->
+        <h3 class="section-subtitle">Toggle Controls</h3>
+        <div class="toggle-row">
+            <label class="switch">
+                <input type="checkbox" checked>
+                <span class="slider-toggle"></span>
+            </label>
+            <label class="switch">
+                <input type="checkbox">
+                <span class="slider-toggle"></span>
+            </label>
+            <label class="switch">
+                <input type="checkbox">
+                <span class="slider-toggle"></span>
+            </label>
+        </div>
+
+        <!-- MINI STATS -->
+        <h3 class="section-subtitle">Quick Stats</h3>
+        <div class="stats-row">
+            <div class="stats-box" onclick="openModal('Views: More details here')">
+                <h4>1.2k</h4>
+                <p>Views</p>
+            </div>
+            <div class="stats-box" onclick="openModal('Downloads: More details here')">
+                <h4>980</h4>
+                <p>Downloads</p>
+            </div>
+            <div class="stats-box" onclick="openModal('Shares: More details here')">
+                <h4>150</h4>
+                <p>Shares</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- MODAL -->
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <p id="modalText"></p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
